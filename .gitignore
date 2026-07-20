@@ -1,0 +1,32 @@
+## Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+*.egg-info/
+.pytest_cache/
+
+## Env / secrets
+.env
+.env.*
+!.env.example
+
+## Storage / generated
+backend/storage/
+!backend/storage/.gitkeep
+
+## Node / Next.js
+node_modules/
+frontend/.next/
+frontend/out/
+frontend/.env*.local
+frontend/tsconfig.tsbuildinfo
+
+## Claude Code local settings (personal to this machine/session)
+.claude/settings.local.json
+
+## Editors / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
